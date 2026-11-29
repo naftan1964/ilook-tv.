@@ -569,7 +569,7 @@ def main():
     else:
         report_lines.append("🎉 Найдены все каналы из списка!")
 
-        report_text = "\n".join(report_lines)
+    report_text = "\n".join(report_lines)
     print("\n" + report_text + "\n")
 
     with open("report.txt", "w", encoding="utf-8") as rf:
