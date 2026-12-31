@@ -1,10 +1,10 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg2.xml.gz" catchup="shift" catchup-days="5"
 #EXTINF:-1 group-title="📸Эфирные",НТВ HD
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/213/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/213/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",НТВ HD (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/213/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/213/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",НТВ HD (3)
 #EXTGRP:📸Эфирные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/213/index.m3u8
@@ -13,61 +13,61 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/213/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/501/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Россия 1 HD
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/205/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/205/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Россия 1 HD (2)
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/205/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/205/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Россия 1 HD (3)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/205/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/205/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Россия 1
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/504/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/504/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Первый канал HD
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/204/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/204/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Первый канал HD (2)
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/204/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/204/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Первый канал HD (3)
 #EXTGRP:📸Эфирные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/204/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Первый канал
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/127/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/127/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",РЕН ТВ HD
 #EXTGRP:📸Эфирные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2024/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",РЕН ТВ HD (2)
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2024/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2024/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",РЕН ТВ HD (3)
 #EXTGRP:📸Эфирные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2024/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",РЕН ТВ
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/128/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/128/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда Плюс HD
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19230/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19230/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда Плюс HD (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19230/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19230/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда Плюс HD (3)
 #EXTGRP:📸Эфирные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19230/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда Плюс
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10059/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10059/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда HD
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15115/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15115/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда HD (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15115/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/15115/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда HD (3)
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15115/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15115/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Звезда
 #EXTGRP:📸Эфирные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/544/index.m3u8
@@ -76,79 +76,79 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/544/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7347/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мосфильм. Золотая коллекция HD (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7347/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7347/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мосфильм. Золотая коллекция HD (3)
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7347/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/7347/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мосфильм. Золотая коллекция
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6392/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6392/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Арсенал HD
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5044/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5044/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Арсенал HD (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5044/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5044/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Арсенал HD (3)
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5044/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5044/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Оружие
 #EXTGRP:📸Эфирные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2087/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Оружие (2)
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2087/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2087/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Оружие (3)
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2087/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2087/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Т24
 #EXTGRP:📸Эфирные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5047/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5047/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Т24 (2)
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5047/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5047/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Т24 (3)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5047/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5047/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мир HD
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15119/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15119/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мир HD (2)
 #EXTGRP:📸Эфирные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15119/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мир HD (3)
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15119/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15119/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Мир
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/113/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/113/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Санкт-Петербург
 #EXTGRP:📸Эфирные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/715/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/715/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Санкт-Петербург (2)
 #EXTGRP:📸Эфирные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/715/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/715/index.m3u8
 #EXTINF:-1 group-title="📸Эфирные",Санкт-Петербург (3)
 #EXTGRP:📸Эфирные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/715/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/715/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Россия 24 HD
 #EXTGRP:📡Новостные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15412/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15412/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Россия 24 HD (2)
 #EXTGRP:📡Новостные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15412/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15412/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Россия 24 HD (3)
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15412/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15412/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",РТР Планета
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18042/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/18042/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",РТР Планета (2)
 #EXTGRP:📡Новостные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/18042/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",РТР Планета (3)
 #EXTGRP:📡Новостные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/18042/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18042/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Москва 24
 #EXTGRP:📡Новостные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/523/index.m3u8
@@ -166,31 +166,31 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2107/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2107/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Мир 24 HD (3)
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2107/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/2107/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Euronews Россия
 #EXTGRP:📡Новостные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/828/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/828/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Euronews Россия (2)
 #EXTGRP:📡Новостные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/828/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/828/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Euronews Россия (3)
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/828/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/828/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Известия HD
 #EXTGRP:📡Новостные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/18039/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/18039/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Известия HD (2)
 #EXTGRP:📡Новостные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/18039/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/18039/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Известия HD (3)
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18039/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/18039/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Центральное телевидение
 #EXTGRP:📡Новостные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2064/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Центральное телевидение (2)
 #EXTGRP:📡Новостные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2064/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2064/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",Центральное телевидение (3)
 #EXTGRP:📡Новостные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2064/index.m3u8
@@ -199,10 +199,10 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2064/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/16075/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",РБК HD (2)
 #EXTGRP:📡Новостные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16075/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/16075/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",РБК HD (3)
 #EXTGRP:📡Новостные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/16075/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/16075/index.m3u8
 #EXTINF:-1 group-title="📡Новостные",360 Новости HD
 #EXTGRP:📡Новостные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/18038/index.m3u8
@@ -214,91 +214,91 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18038/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/18038/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч ТВ HD orig
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/32000/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/32000/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч ТВ HD
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/212/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/212/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч ТВ HD (2)
 #EXTGRP:🏆Спортивные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/212/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч ТВ HD (3)
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/212/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/212/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч ТВ
 #EXTGRP:🏆Спортивные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/535/index.m3u8
-#EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер FHD
+#EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер orig
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2414/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/9246/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер HD
 #EXTGRP:🏆Спортивные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/220/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер HD (2)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/220/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/220/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер HD (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/220/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/220/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Премьер
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/531/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/531/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 1 FHD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2407/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2407/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 1 HD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/222/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/222/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 1 HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/222/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/222/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 1 HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/222/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/222/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 1
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/124/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/124/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 2 HD orig
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/290/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/290/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 2 HD
 #EXTGRP:🏆Спортивные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/211/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 2 HD (2)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/211/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/211/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 2 HD (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/211/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/211/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 2
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/530/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/530/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 3 FHD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2408/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2408/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 3 HD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/206/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/P4AF2ZB98EX2ZVMREBMBSWFF/206/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 3 HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/206/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/206/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 3 HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/206/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/206/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Матч! Футбол 3
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/522/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/522/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Беларусь 5 HD BY
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2177/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2177/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Беларусь 5 HD BY (2)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2177/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2177/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Беларусь 5 HD BY (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2177/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/2177/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Беларусь 5 HD BY (4)
 #EXTGRP:🏆Спортивные
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/2177/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2177/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Беларусь 5 BY
 #EXTGRP:🏆Спортивные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5060/index.m3u8
@@ -310,139 +310,139 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31612/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31612/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Megogo Спорт HD (3)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31612/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31612/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Megogo Спорт HD (4)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31612/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31612/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 1 HD orig
 #EXTGRP:🏆Спортивные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6541/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 1 HD
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/271/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/271/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 1 HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/271/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/271/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 1 HD (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/271/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/271/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 1
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6543/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6543/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 2 HD orig
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6542/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6542/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 2 HD
 #EXTGRP:🏆Спортивные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/270/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 2 HD (2)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/270/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/270/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 2 HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/270/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/270/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Setanta Sports 2
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6544/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6544/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Viju+ Sport HD orig
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5065/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5065/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Viju+ Sport HD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2007/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2007/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Viju+ Sport HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2007/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2007/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Viju+ Sport HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2007/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2007/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Viju+ Sport
 #EXTGRP:🏆Спортивные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/160/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Футбол HD
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6554/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6554/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Футбол HD (2)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6554/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6554/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Футбол HD (3)
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6554/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6554/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Футбол HD (4)
 #EXTGRP:🏆Спортивные
 https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/6554/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Футбол UHD
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19430/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/19430/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Прайм Спорт HD
 #EXTGRP:🏆Спортивные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20135/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Прайм Спорт HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20135/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20135/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Прайм Спорт HD (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20135/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/20135/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Прайм Спорт HD (4)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20135/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20135/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Спорт HD
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20138/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20138/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Спорт HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20138/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20138/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Спорт HD (3)
 #EXTGRP:🏆Спортивные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20138/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Окко Спорт HD (4)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20138/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/20138/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 1 HD orig
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5075/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5075/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 1 HD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/228/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/228/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 1 HD (2)
 #EXTGRP:🏆Спортивные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/228/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 1 HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/228/index.m3u8
-#EXTINF:-1 group-title="🏆Спортивные",Eurosport 1 UHD
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/228/index.m3u8
+#EXTINF:-1 group-title="🏆Спортивные",Eurosport 1
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19432/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/141/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 2 HD orig
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5076/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5076/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 2 HD
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/234/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/234/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 2 HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/234/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/234/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 2 HD (3)
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/234/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/234/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",Eurosport 2 UHD
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19431/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19431/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",BOX SportCast HD
 #EXTGRP:🏆Спортивные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31650/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31650/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",BOX SportCast HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31650/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31650/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",BOX SportCast HD (3)
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31650/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/31650/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",BOX SportCast HD (4)
 #EXTGRP:🏆Спортивные
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/31650/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31650/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL Prime HD orig
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/9003/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/9003/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL Prime HD
 #EXTGRP:🏆Спортивные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19396/index.m3u8
@@ -451,55 +451,55 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19396/index.m3u8
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/19396/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL Prime HD (3)
 #EXTGRP:🏆Спортивные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19396/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/19396/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL orig
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/9250/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/9250/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL HD
 #EXTGRP:🏆Спортивные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/215/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL HD (2)
 #EXTGRP:🏆Спортивные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/215/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/215/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL HD (3)
 #EXTGRP:🏆Спортивные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/215/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/215/index.m3u8
 #EXTINF:-1 group-title="🏆Спортивные",KHL
 #EXTGRP:🏆Спортивные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/519/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Premiere HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/202/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/202/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Premiere HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/202/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/202/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Premiere HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/202/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/202/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Megahit HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/201/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/201/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Megahit HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/201/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/201/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Megahit HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/201/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/201/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Comedy HD
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/200/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/200/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Comedy HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/200/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/200/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju+ Comedy HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/200/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/200/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Action HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6386/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6386/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Action HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6386/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6386/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Action HD (3)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6386/index.m3u8
@@ -508,112 +508,112 @@ http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6386/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6387/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6387/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6387/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6387/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6387/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Русское HD
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6388/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6388/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Русское HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6388/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6388/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Viju TV1000 Русское HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6388/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6388/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Мужское Кино HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10045/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10045/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Мужское Кино HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10045/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10045/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Мужское Кино HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10045/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10045/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинохит HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7250/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинохит HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7250/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7250/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинохит HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7250/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/7250/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киномикс HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7249/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киномикс HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7249/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7249/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киномикс HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7249/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7249/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопремьера HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/224/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/224/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопремьера HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/224/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/224/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопремьера HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/224/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/224/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Наше Новое Кино HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19231/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19231/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Наше Новое Кино HD (2)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/19231/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Наше Новое Кино HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19231/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19231/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинокомедия HD
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7248/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/7248/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинокомедия HD (2)
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7248/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинокомедия HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7248/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7248/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киноужас HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2056/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киноужас HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2056/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2056/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Киноужас HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2056/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/2056/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Родное Кино
 #EXTGRP:🍹Кино и сериалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/126/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Родное Кино (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/126/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/126/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Родное Кино (3)
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/126/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино Премиум HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/911/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/911/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино Премиум HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/911/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/911/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино Премиум HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/911/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/911/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/154/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/154/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/154/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/154/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Дом Кино (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/154/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/154/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Иллюзион+
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2038/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2038/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Иллюзион+ (2)
 #EXTGRP:🍹Кино и сериалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2038/index.m3u8
@@ -622,148 +622,148 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2038/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2038/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Русский иллюзион HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2114/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2114/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Русский иллюзион HD (2)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2114/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Русский иллюзион HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2114/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2114/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопоказ HD
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2439/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2439/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопоказ HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2439/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2439/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кинопоказ HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2439/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2439/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 1 HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7260/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7260/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 1 HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7260/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7260/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 1 HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7260/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/7260/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 2 HD
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7261/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7261/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 2 HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/7261/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7261/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",KinoJam 2 HD (3)
 #EXTGRP:🍹Кино и сериалы
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/7261/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7261/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кино ТВ HD
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2097/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2097/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кино ТВ HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2097/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2097/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Кино ТВ HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2097/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2097/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедия
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/733/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/733/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедия (2)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/733/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедия (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/733/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/733/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Камеди HD
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2441/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2441/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Камеди HD (2)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2441/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Камеди HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2441/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2441/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедийное HD
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/912/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/912/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедийное HD (2)
 #EXTGRP:🍹Кино и сериалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/912/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Комедийное HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/912/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/912/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2106/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2106/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2106/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2106/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2106/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2106/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое Кино HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20014/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое Кино HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20014/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20014/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Любимое Кино HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20014/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20014/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Еврокино
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/549/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Еврокино (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/549/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/549/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Еврокино (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/549/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/549/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",VHS-ка HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5006/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",VHS-ка HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5006/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/5006/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",VHS-ка HD (3)
 #EXTGRP:🍹Кино и сериалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5006/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",ТВ 21
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/525/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/525/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",ТВ 21 (2)
 #EXTGRP:🍹Кино и сериалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/525/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",ТВ 21 (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/525/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/525/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",9-1-1 HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2049/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2049/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",9-1-1 HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2049/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2049/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",9-1-1 HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2049/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2049/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",НСТ
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/726/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/726/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",НСТ (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/726/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/726/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",НСТ (3)
 #EXTGRP:🍹Кино и сериалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/726/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Шокирующее HD
 #EXTGRP:🍹Кино и сериалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6299/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6299/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Шокирующее HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6299/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6299/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Шокирующее HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6299/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/6299/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Страшное HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/7247/index.m3u8
@@ -775,52 +775,52 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/7247/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/7247/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Cinema HD
 #EXTGRP:🍹Кино и сериалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19233/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19233/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Cinema HD (2)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19233/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/19233/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",Cinema HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/19233/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19233/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",.sci-fi HD
 #EXTGRP:🍹Кино и сериалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20020/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",.sci-fi HD (2)
 #EXTGRP:🍹Кино и сериалы
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/20020/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20020/index.m3u8
 #EXTINF:-1 group-title="🍹Кино и сериалы",.sci-fi HD (3)
 #EXTGRP:🍹Кино и сериалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20020/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20020/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Леонид Гайдай
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17004/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17004/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Леонид Гайдай (2)
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17004/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17004/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Леонид Гайдай (3)
 #EXTGRP:🍧Наше Ретро
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17004/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17004/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Эльдар Рязанов
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17012/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17012/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Эльдар Рязанов (2)
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17012/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17012/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Эльдар Рязанов (3)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/17012/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17012/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Луи де Фюнес
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17000/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17000/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Луи де Фюнес (2)
 #EXTGRP:🍧Наше Ретро
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17000/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Луи де Фюнес (3)
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17000/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17000/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF The X-Files
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17002/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/17002/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF The X-Files (2)
 #EXTGRP:🍧Наше Ретро
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/17002/index.m3u8
@@ -838,40 +838,40 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17003/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17003/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Городок
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/18097/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/18097/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Городок (2)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/18097/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18097/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",VF Городок (3)
 #EXTGRP:🍧Наше Ретро
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/18097/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/18097/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Агата Кристи HD
 #EXTGRP:🍧Наше Ретро
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13024/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Агата Кристи HD (2)
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13024/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13024/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Агата Кристи HD (3)
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13024/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13024/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Квартирник HD
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13035/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13035/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Квартирник HD (2)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13035/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13035/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",MM Квартирник HD (3)
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13035/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13035/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",StrahTV Сваты
 #EXTGRP:🍧Наше Ретро
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11062/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",StrahTV Сваты (2)
 #EXTGRP:🍧Наше Ретро
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11062/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11062/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",StrahTV Сваты (3)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11062/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11062/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",CineMan Лесник
 #EXTGRP:🍧Наше Ретро
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16065/index.m3u8
@@ -880,127 +880,127 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16065/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/16065/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",CineMan Лесник (3)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/16065/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/16065/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",CineMan ПёС + Лихач
 #EXTGRP:🍧Наше Ретро
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/16064/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/16064/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",CineMan ПёС + Лихач (2)
 #EXTGRP:🍧Наше Ретро
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16064/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/16064/index.m3u8
 #EXTINF:-1 group-title="🍧Наше Ретро",CineMan ПёС + Лихач (3)
 #EXTGRP:🍧Наше Ретро
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/16064/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/16064/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Russian HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31704/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31704/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Russian HD (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31704/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31704/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Russian HD (3)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31704/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Comedy HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14135/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14135/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Comedy HD (2)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14135/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Comedy HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14135/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14135/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Thriller HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31693/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31693/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Thriller HD (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31693/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31693/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Thriller HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31693/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31693/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Action HD
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31694/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31694/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Action HD (2)
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31694/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Action HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31694/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31694/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Adventure HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31698/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31698/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Adventure HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31698/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31698/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Adventure HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31698/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31698/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Detective HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31699/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31699/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Detective HD (2)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31699/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Detective HD (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31699/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31699/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Fantastic HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31702/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31702/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Fantastic HD (2)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31702/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Z!Fantastic HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31702/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31702/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS 60fps
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31637/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31637/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS 60fps (2)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31637/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31637/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS 60fps (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31637/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31637/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Киноплёнка
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31638/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31638/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Киноплёнка (2)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31638/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Киноплёнка (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31638/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31638/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Premiere
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31641/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31641/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Premiere (2)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31641/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31641/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Premiere (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31641/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31641/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Страшное
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31642/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31642/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Страшное (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31642/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31642/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Страшное (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31642/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31642/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS СССР
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31643/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31643/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS СССР (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31643/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31643/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS СССР (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31643/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31643/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Movie Hits
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31644/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31644/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VeleS Movie Hits (2)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31644/index.m3u8
@@ -1009,37 +1009,37 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31644/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31644/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU СССР HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11026/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU СССР HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11026/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU СССР HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11026/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Comedy HD
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Comedy HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15026/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Comedy HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15026/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15026/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Premiere HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11039/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11039/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Premiere HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11039/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11039/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Premiere HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11039/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/11039/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Fantastic HD
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11032/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Fantastic HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11032/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11032/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU Fantastic HD (3)
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11032/index.m3u8
@@ -1048,34 +1048,34 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11032/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11042/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU VHS HDR (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11042/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11042/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",BCU VHS HDR (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11042/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11042/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11004/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11004/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11004/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/11004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Top
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11005/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Top (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11005/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Top (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11005/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan РуКино
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11013/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan РуКино (2)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11013/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11013/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan РуКино (3)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11013/index.m3u8
@@ -1090,139 +1090,139 @@ http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20112/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20112/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Action
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11006/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11006/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Action (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11006/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11006/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Action (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11006/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11006/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Thriller
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Thriller (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11007/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Thriller (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11007/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Катастрофы
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15106/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15106/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Катастрофы (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15106/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15106/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Катастрофы (3)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15106/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Ужасы
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11010/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11010/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Ужасы (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11010/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11010/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",CineMan Ужасы (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11010/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11010/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Роскино HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13050/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13050/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Роскино HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13050/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13050/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Роскино HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13050/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13050/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm RU HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13014/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13014/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm RU HD (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13014/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13014/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm RU HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13014/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13014/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Комедия HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13019/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13019/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Комедия HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13019/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13019/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Комедия HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13019/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13019/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Приключения HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13060/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13060/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Приключения HD (2)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13060/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM USSR Приключения HD (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13060/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13060/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия Classic HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13037/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13037/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия Classic HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13037/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13037/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия Classic HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13037/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13037/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия HD
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13038/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13038/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия HD (2)
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13038/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Комедия HD (3)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13038/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13038/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик Classic HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13027/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13027/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик Classic HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13027/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13027/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик Classic HD (3)
 #EXTGRP:🍷Кинозалы
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13027/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13028/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13028/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13028/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13028/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Боевик HD (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13028/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13028/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Триллер HD
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13058/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13058/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Триллер HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13058/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13058/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Триллер HD (3)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13058/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13058/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 1 HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13011/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13011/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 1 HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13011/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13011/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 1 HD (3)
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13011/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 2 HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13012/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13012/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 2 HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13012/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13012/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 2 HD (3)
 #EXTGRP:🍷Кинозалы
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/13012/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13012/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 3 HD
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13013/index.m3u8
@@ -1231,34 +1231,34 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13013/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13013/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM NewFilm 3 HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13013/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/13013/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Катастрофа HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13034/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13034/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Катастрофа HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13034/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13034/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Катастрофа HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13034/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13034/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Погружение HD
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13047/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13047/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Погружение HD (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13047/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13047/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Погружение HD (3)
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13047/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Приключения HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13048/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13048/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Приключения HD (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13048/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13048/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Приключения HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13048/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13048/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Фантастика HD
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13062/index.m3u8
@@ -1267,244 +1267,244 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13062/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13062/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Фантастика HD (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13062/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13062/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM UFO HD
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13017/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM UFO HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13017/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13017/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM UFO HD (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13017/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13017/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Ужасы HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13099/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/13099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Ужасы HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/13099/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/13099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",MM Ужасы HD (3)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/13099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Best
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14236/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14236/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Best (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14236/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14236/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Best (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14236/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14236/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV New Кино
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14177/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14177/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV New Кино (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14177/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14177/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV New Кино (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14177/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14177/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Thriller
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15168/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15168/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Thriller (2)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15168/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Thriller (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15168/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/15168/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Adrenaline
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15105/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15105/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Adrenaline (2)
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15105/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Adrenaline (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15105/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15105/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Русские Фильмы
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14174/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Русские Фильмы (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14174/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14174/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Русские Фильмы (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14174/index.m3u8
-#EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Советские Фильмы
-#EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14175/index.m3u8
-#EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Советские Фильмы (2)
-#EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14175/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14174/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Советские Фильмы 4K
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/19435/index.m3u8
+#EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Советские Фильмы
+#EXTGRP:🍷Кинозалы
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14175/index.m3u8
+#EXTINF:-1 group-title="🍷Кинозалы",Yosso TV Советские Фильмы 4K (2)
+#EXTGRP:🍷Кинозалы
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/19435/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV VHS
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14172/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14172/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV VHS (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14172/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14172/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",Yosso TV VHS (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14172/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/14172/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Adventure
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10000/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10000/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Adventure (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10000/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10000/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Adventure (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10000/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10000/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Comedy
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10003/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Comedy (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10003/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10003/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Comedy (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10003/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10003/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Family
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Family (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10004/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Family (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10004/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10004/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Fantasy
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10005/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Fantasy (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10005/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Fantasy (3)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10005/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10005/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Mystic
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10007/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Mystic (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10007/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Mystic (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10007/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10007/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Ужасы
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10008/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Ужасы (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10008/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10008/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Ужасы (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10008/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10008/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF VHS MIX
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10009/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10009/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF VHS MIX (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10009/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10009/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF VHS MIX (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10009/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10009/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Премьера
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10051/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10051/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Премьера (2)
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10051/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Премьера (3)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10051/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10051/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Premiere
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10052/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10052/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Premiere (2)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10052/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Premiere (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10052/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10052/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Комедия
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10055/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10055/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Комедия (2)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10055/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10055/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Комедия (3)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10055/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10055/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Катастрофы
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10080/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10080/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Катастрофы (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10080/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10080/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Катастрофы (3)
 #EXTGRP:🍷Кинозалы
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/10080/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10080/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Боевик
 #EXTGRP:🍷Кинозалы
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/10087/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Боевик (2)
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/10087/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10087/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",VF Боевик (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/10087/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/10087/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premiere HD
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11094/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11094/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premiere HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11094/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11094/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premiere HD (3)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11094/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premium HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11095/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11095/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premium HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11095/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11095/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Premium HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11095/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11095/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Thriller HD
 #EXTGRP:🍷Кинозалы
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Thriller HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11099/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG Thriller HD (3)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11099/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG РуКино HD
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11096/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11096/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG РуКино HD (2)
 #EXTGRP:🍷Кинозалы
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11096/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11096/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG РуКино HD (3)
 #EXTGRP:🍷Кинозалы
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11096/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG VHS HD
 #EXTGRP:🍷Кинозалы
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15000/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15000/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG VHS HD (2)
 #EXTGRP:🍷Кинозалы
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15000/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15000/index.m3u8
 #EXTINF:-1 group-title="🍷Кинозалы",PG VHS HD (3)
 #EXTGRP:🍷Кинозалы
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15000/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15000/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Z!Travel HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/17063/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/17063/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Z!Travel HD (2)
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/17063/index.m3u8
@@ -1519,91 +1519,91 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31705/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31705/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Z!Science HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31705/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31705/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",The Explorers HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/16035/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",The Explorers HD (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/16035/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/16035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",The Explorers HD (3)
 #EXTGRP:🌎Познавательные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/16035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",National Geographic HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14001/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14001/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",National Geographic HD (2)
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/14001/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",National Geographic HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/14001/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/14001/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Мужской HD
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20035/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Мужской HD (2)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20035/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Мужской HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20035/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20035/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TERRA HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2416/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2416/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TERRA HD (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2416/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2416/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TERRA HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2416/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2416/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",DocuBox HD
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/968/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/968/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",DocuBox HD (2)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/968/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/968/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",DocuBox HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/968/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/968/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",StrahTV Космо HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/11065/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11065/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",StrahTV Космо HD (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11065/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11065/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",StrahTV Космо HD (3)
 #EXTGRP:🌎Познавательные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11065/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Stories HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20155/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20155/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Stories HD (2)
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20155/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Stories HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20155/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20155/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Mayday HD
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20159/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Mayday HD (2)
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20159/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20159/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",BOX Mayday HD (3)
 #EXTGRP:🌎Познавательные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20159/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",CineMan Air Crash HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/32228/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/32228/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",CineMan Air Crash HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/32228/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/32228/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",CineMan Air Crash HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/32228/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/32228/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Yosso TV Science
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31617/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31617/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Yosso TV Science (2)
 #EXTGRP:🌎Познавательные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31617/index.m3u8
@@ -1615,79 +1615,79 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31617/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/31619/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Yosso TV Travel (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/31619/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/31619/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Yosso TV Travel (3)
 #EXTGRP:🌎Познавательные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/31619/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Большая Азия HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2009/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2009/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Большая Азия HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2009/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2009/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Большая Азия HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2009/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2009/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Discovery Channel HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/227/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/227/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Discovery Channel HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/227/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/227/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Discovery Channel HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/227/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/227/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Investigation Discovery HD
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2102/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2102/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Investigation Discovery HD (2)
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2102/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Investigation Discovery HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2102/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2102/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Первый космический HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/908/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/908/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Первый космический HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/908/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/908/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Первый космический HD (3)
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/908/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/908/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Телепутешествия
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2051/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2051/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Телепутешествия (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2051/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2051/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Телепутешествия (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2051/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2051/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Глазами Туриста HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2104/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2104/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Глазами Туриста HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2104/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2104/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Глазами Туриста HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2104/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2104/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Приключения HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/920/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/920/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Приключения HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/920/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/920/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Приключения HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/920/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/920/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju Explore HD
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6381/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6381/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju Explore HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6381/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6381/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju Explore HD (3)
 #EXTGRP:🌎Познавательные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6381/index.m3u8
@@ -1696,127 +1696,127 @@ http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6381/index.m3u8
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/203/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju History HD (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/203/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/203/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju History HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/203/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/203/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju+ Planet HD
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/9027/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/9027/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju+ Planet HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/9027/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/9027/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Viju+ Planet HD (3)
 #EXTGRP:🌎Познавательные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/9027/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",History HD
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/231/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/231/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",History HD (2)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/231/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/231/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",History HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/231/index.m3u8
-#EXTINF:-1 group-title="🌎Познавательные",History 2 HD orig
-#EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/9013/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/231/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",History 2 HD
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/1052/index.m3u8
-#EXTINF:-1 group-title="🌎Познавательные",History 2 HD orig (2)
+#EXTINF:-1 group-title="🌎Познавательные",History 2 HD orig
 #EXTGRP:🌎Познавательные
 http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/9013/index.m3u8
+#EXTINF:-1 group-title="🌎Познавательные",History 2 HD (2)
+#EXTGRP:🌎Познавательные
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/1052/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel+Adventure HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/32097/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/32097/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel+Adventure HD (2)
 #EXTGRP:🌎Познавательные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/32097/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel+Adventure HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/32097/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/32097/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel Channel HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/233/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/233/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel Channel HD (2)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/233/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/233/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Travel Channel HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/233/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/233/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TravelXP HD
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/15018/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TravelXP HD (2)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15018/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/15018/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",TravelXP HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/15018/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/15018/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Моя Планета HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2090/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2090/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Моя Планета HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2090/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2090/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Моя Планета HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2090/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2090/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Big Planet HD
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20036/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20036/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Big Planet HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20036/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20036/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Big Planet HD (3)
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20036/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/20036/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикий
 #EXTGRP:🌎Познавательные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/847/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/847/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикий (2)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/847/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/847/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикий (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/847/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/847/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикая рыбалка HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2005/index.m3u8
+http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2005/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикая рыбалка HD (2)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2005/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2005/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Дикая рыбалка HD (3)
 #EXTGRP:🌎Познавательные
-http://2b26c4a1.amazzin.pw/iptv/H2D2PZRSF54ZEE/2005/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2005/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Диалоги о рыбалке HD
 #EXTGRP:🌎Познавательные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2394/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2394/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Диалоги о рыбалке HD (2)
 #EXTGRP:🌎Познавательные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2394/index.m3u8
 #EXTINF:-1 group-title="🌎Познавательные",Диалоги о рыбалке HD (3)
 #EXTGRP:🌎Познавательные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2394/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2394/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Analized HD
 #EXTGRP:🌹Ночные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Analized HD (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6168/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Analized HD (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6168/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Time
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12181/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12181/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Time (2)
 #EXTGRP:🌹Ночные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12181/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Time (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12181/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12181/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Teen Angels
 #EXTGRP:🌹Ночные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12183/index.m3u8
@@ -1828,28 +1828,28 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12183/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12183/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Only
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12184/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12184/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Only (2)
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12184/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Only (3)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12184/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12184/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Mom
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12189/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12189/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Mom (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12189/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12189/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Anal Mom (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12189/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12189/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",All Anal
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12192/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12192/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",All Anal (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12192/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12192/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",All Anal (3)
 #EXTGRP:🌹Ночные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12192/index.m3u8
@@ -1864,22 +1864,22 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6167/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6167/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Private TV
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/243/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/243/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Private TV (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/243/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/243/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Private TV (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/243/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/243/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Evil Angel HD
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6199/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6199/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Evil Angel HD (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6199/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6199/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Evil Angel HD (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6199/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/6199/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Fake Taxi HD
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6202/index.m3u8
@@ -1888,7 +1888,7 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6202/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6202/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Fake Taxi HD (3)
 #EXTGRP:🌹Ночные
-https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/6202/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6202/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Japan HDV
 #EXTGRP:🌹Ночные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6225/index.m3u8
@@ -1900,55 +1900,55 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6225/index.m3u8
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6225/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Little Asians HD
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6230/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6230/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Little Asians HD (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6230/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6230/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Little Asians HD (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6230/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/6230/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Public Agent
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6246/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6246/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Public Agent (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6246/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6246/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Public Agent (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6246/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6246/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Trans Angels
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6259/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6259/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Trans Angels (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6259/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6259/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Trans Angels (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6259/index.m3u8
+https://9f1ea72b.ottrast.com/iptv/7XHUDY2P4ME2PL/6259/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",StrahTV Ох-Ах HD
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11068/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11068/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",StrahTV Ох-Ах HD (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11068/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/11068/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",StrahTV Ох-Ах HD (3)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/11068/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/11068/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",French Lover
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12124/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12124/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",French Lover (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12124/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12124/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",French Lover (3)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12124/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12124/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Family Swap
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12155/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12155/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Family Swap (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12155/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12155/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Family Swap (3)
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12155/index.m3u8
@@ -1957,10 +1957,10 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12155/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12156/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Family Strokes (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12156/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12156/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Family Strokes (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12156/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12156/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Bratty Sis
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12161/index.m3u8
@@ -1972,13 +1972,13 @@ http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12161/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12161/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Banana Fever
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12168/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Banana Fever (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12168/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Banana Fever (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12168/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12168/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Asshole Fever
 #EXTGRP:🌹Ночные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12169/index.m3u8
@@ -1990,28 +1990,28 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12169/index.m3u8
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12169/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Alex Legend
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12193/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12193/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Alex Legend (2)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12193/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/12193/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Alex Legend (3)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/12193/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/12193/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx
 #EXTGRP:🌹Ночные
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20089/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20089/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20089/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20089/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20089/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx TWO
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20090/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20090/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx TWO (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/20090/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/20090/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",CineMan ExExEx TWO (3)
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/20090/index.m3u8
@@ -2035,46 +2035,46 @@ http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6221/index.m3u8
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6221/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Vivid Red HD
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2162/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2162/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Vivid Red HD (2)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2162/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2162/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Vivid Red
 #EXTGRP:🌹Ночные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2162/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Exxxotica HD
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2397/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2397/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Exxxotica HD (2)
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/2397/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Exxxotica HD (3)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/2397/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2397/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",XXL
 #EXTGRP:🌹Ночные
 http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/5009/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",XXL (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5009/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5009/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",XXL (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/5009/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/5009/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Cherry Pimps
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6185/index.m3u8
+http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6185/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Cherry Pimps (2)
 #EXTGRP:🌹Ночные
-http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6185/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6185/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Cherry Pimps (3)
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6185/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6185/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Club Sweethearts HD
 #EXTGRP:🌹Ночные
-http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6186/index.m3u8
+http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6186/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Club Sweethearts HD (2)
 #EXTGRP:🌹Ночные
 http://9d43b725.ottolok.net/iptv/WHM4ZEK26FD6DY/6186/index.m3u8
 #EXTINF:-1 group-title="🌹Ночные",Club Sweethearts HD (3)
 #EXTGRP:🌹Ночные
-http://dbca06a0.rossteleccom.net/iptv/3F6EXEEA7RHP74/6186/index.m3u8
+http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/6186/index.m3u8
